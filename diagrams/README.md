@@ -1,6 +1,6 @@
-# Azure diagrams — 2026-11-30
+# Azure diagrams — 2026-12-07
 
-What changed: [changes/2026-11-30.md](../changes/2026-11-30.md)
+What changed: [changes/2026-12-07.md](../changes/2026-12-07.md)
 
 ## Overview
 
